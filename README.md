@@ -31,7 +31,4 @@ I specialize in **Python**, **Large Language Models (LLMs)**, and extracting mea
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000" />
 </p>
 
-### 📈 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=BaranUncu&show_icons=true&theme=radical" alt="Baran's GitHub Stats" />
-</p>
+
