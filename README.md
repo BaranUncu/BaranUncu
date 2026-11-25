@@ -24,13 +24,6 @@ engineering, backend development and data science.
 - [FRP AI Game Master Engine](https://github.com/BaranUncu/frp-ai-engine)
   - Experimental AI-assisted RPG engine.
 
-## Currently Learning
-
-- Backend development and REST APIs
-- Data structures and algorithms
-- Database design
-- Software engineering practices
-
 ## Career Interests
 
 - Software Development
